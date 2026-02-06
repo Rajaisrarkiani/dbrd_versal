@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { supabase } from './supabaseClient';
 import { Fighter, Fight, ViewType } from './types';
-import Sidebar from './components/Sidebar';
+//import Sidebar from './components/Sidebar';
 import Overview from './components/Overview';
 import FighterList from './components/FighterList';
 import FightHistory from './components/FightHistory';
