@@ -1,0 +1,5 @@
+{
+  "name": "UFC Octagon Analytics",
+  "description": "A high-performance dashboard for UFC (MMA) data visualization, featuring fighter statistics, fight histories, and performance analytics powered by Supabase.",
+  "requestFramePermissions": []
+}
